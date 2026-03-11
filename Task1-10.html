@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasks</title>
+</head>
+<body>
+
+<div>
+<h1>Task1</h1>
+<h2 id="operation"></h2>
+<h3 id="result"></h3>
+
+<script>
+
+let operation = prompt("Enter operation (+, -, *, /)");
+let num1 = Number(prompt("Enter first number"));
+let num2 = Number(prompt("Enter second number"));
+
+let result;
+
+if (operation == "+") {
+    result = num1 + num2;
+}
+else if (operation == "-") {
+    result = num1 - num2;
+}
+else if (operation == "*") {
+    result = num1 * num2;
+}
+else if (operation == "/") {
+    result = num1 / num2;
+}
+else {
+    console.log("Invalid operation");
+}
+
+console.log("Result:", result);
+
+
+document.getElementById("operation").innerHTML = 
+    "Operation: " + num1 + " " + operation + " " + num2;
+
+document.getElementById("result").innerHTML = 
+    "Result: " + result;
+
+</script>
+</div>
+<br><hr>
+<div>
+
+<h1>Task2</h1>
+<script>
+
+let mark =88;
+let result2;
+if(mark<100&&mark>90)
+{
+result2="A+";
+}
+else if(mark<=89 && mark>=80)
+{
+    result2="A";
+}
+else if(mark<= 79 && mark>=70)
+{
+    result2="B";
+}
+else if(mark<=69 && mark>=60)
+{
+    result2="C";
+}
+else if(mark<=59 && mark >=50)
+{
+    result2="D";
+}
+else{
+    result2="Fail"
+}
+
+document.write(result2);
+
+
+</script>
+</div>
+
+<br><hr>
+
+<div>
+    <h1>Task3</h1>
+<script>
+const pi = 3.14;
+
+let radius = 5;
+
+let area = pi * radius * radius;
+
+console.log("Area of the circle:", area);
+
+</script>
+</div>
+
+<br><hr>
+
+<div>
+    <h1>Task4</h1>
+    <h3 id="result3"></h3>
+    <script>
+        let x = Number(prompt("enter x value"));
+        let y = Number(prompt("enter y value"));
+        
+        let result3;
+
+        if(x>y)
+    {
+        result3= "Hello Word";
+    }
+    else if(x<y)
+    {
+        result3="GG";
+    }
+
+    alert(result3);
+    console.log(result3);
+
+    document.getElementById("result3").innerHTML = 
+    "Result: " + result3;
+    </script>
+</div>
+
+<br><hr>
+<div>
+    <h1>Task5</h1>
+    <script>
+        let number1 = prompt("enter number 1");
+        number1=Number(number1);
+        let number2 = prompt("enter number 2");
+        number2=Number(number2);
+
+        let sum = number1+number2;
+        let multi =number1*number2;
+
+        console.log("Sum :",sum,"Multiplication ",multi);
+        document.write("Sum: " + sum + " | Multiplication: " + multi);
+
+    </script>
+</div>
+
+<br><hr>
+
+<div>
+    <h1>Task6</h1>
+    <script>
+        let Name =prompt("What your Name");
+        let Age  =Number(prompt("enter your Age"));
+        let City =prompt("enter your City");
+
+        console.log("Hello"+Name +"\n"
+       ,"You are "+Age+"Years old and you live in  "+City
+        );
+        alert("Hello " + Name + "!\n" +
+             "You are " + Age + " years old and you live in " + City );
+
+       document.write("Hello " + Name + "<br>" +
+               "You are " + Age + " years old and you live in " + City );        
+
+
+    </script>
+</div>
+
+<br><hr>
+
+<div>
+    <h1>Task7</h1>
+    <script>
+    let num = Number(prompt("Enter a number:"));
+
+    if (num % 2 == 0) {
+    alert(num + " is Even");
+    } 
+
+    else {
+    alert(num + " is Odd");
+            }   
+
+    </script>
+</div>
+
+<br><hr>
+
+<div>
+    <h1>Task8</h1>
+    <script>
+        let age =prompt("enter your Age")
+        let copy;
+
+        if(age<13)
+        {
+            copy="Child";
+        }      
+
+        else if(age >=13&&age <=19)
+        {
+            copy="Teenager"
+        }
+
+        else if(age >=20 && age <=59)
+        {
+            copy="Adult"
+        }
+
+        else if(age>=60)
+        {
+            copy="Senior";
+        }
+        alert("You are an "+copy);
+        console.log("You are an "+copy);
+    </script>
+</div>
+
+<br><hr>
+
+<div>
+    <h1>Task9</h1>
+    <script>
+        let UserName=prompt("enter your UserName")
+        let PassWord=prompt("enter your PassWord")
+
+        if(PassWord=="1234" && UserName == "User1")
+        {
+            alert("Login Successful")
+            console.log("Login Successful")
+        }
+
+        else 
+        {
+            alert("invalid your UserName or PassWord")
+            console.log("invalid your UserName or PassWord")
+        }
+    </script>
+</div>
+
+</body>
+</html>
